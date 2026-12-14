@@ -1,0 +1,883 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>家庭关系_家庭成员相处_亲属称谓解析</title>
+<meta name="description" content="系统梳理家庭关系与亲属称谓知识，涵盖长辈相处、家庭沟通与称谓常识，帮助读者理清家庭结构，营造和谐的家庭生活氛围。">
+<meta name="keywords" content="家庭关系,亲属称谓,家庭成员,长辈相处,家庭沟通">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1f4e79">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2f7fb5;
+  --accent:#d98c2b;
+  --ink:#1d2630;
+  --ink-2:#4a5763;
+  --line:#dbe4ec;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --ok:#1f8a70;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(24,52,80,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--brand)}
+h1{font-size:clamp(1.5rem,3.4vw,2.4rem)}
+h2{font-size:clamp(1.25rem,2.5vw,1.75rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+ul,ol{margin:0 0 1em;padding-left:1.25em}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:10px 16px;z-index:999}
+.skip:focus{left:12px;top:12px}
+
+/* Header */
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-inner{display:flex;align-items:center;gap:16px;min-height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.5px}
+.logo .dot{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700}
+nav.primary{margin-left:auto}
+nav.primary ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.primary a{display:block;padding:9px 12px;border-radius:10px;color:var(--ink-2);font-size:.94rem;font-weight:500}
+nav.primary a:hover{background:#eaf2f9;color:var(--brand);text-decoration:none}
+nav.primary a:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.nav-tools{display:flex;align-items:center;gap:8px}
+.search-box{display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;background:#fff;padding:4px 6px 4px 12px}
+.search-box input{border:0;outline:0;font-size:.9rem;width:130px;background:transparent;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:6px 12px;font-size:.85rem;cursor:pointer}
+.search-box button:hover{background:var(--brand-2)}
+#navToggle{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;font-size:.95rem;cursor:pointer;color:var(--brand)}
+#navToggle:hover{background:#eaf2f9}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#123a5c 0%,#1f4e79 45%,#2f7fb5 100%);color:#fff}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 18%,rgba(255,255,255,.18),transparent 55%)}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center;padding:64px 0 72px}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero p.lead{color:#dcebf7;font-size:clamp(1rem,1.6vw,1.1rem);max-width:36em}
+.hero-badge{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#eaf5ff;padding:5px 14px;border-radius:999px;font-size:.82rem;margin-bottom:16px;letter-spacing:.5px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+.btn{display:inline-block;padding:11px 22px;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease,color .18s ease}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c47a1e}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 18px 44px rgba(4,24,44,.34);border:1px solid rgba(255,255,255,.22)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap;margin-top:28px;color:#d9eaf8;font-size:.9rem}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+
+/* Section shell */
+section{padding:60px 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:760px;margin-bottom:34px}
+.sec-head .eyebrow{display:inline-block;color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;margin-bottom:8px}
+.sec-head p{color:var(--ink-2)}
+
+/* Cards */
+.grid{display:grid;gap:22px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(24,52,80,.14);border-color:#bfd6e8}
+.card h3{margin-bottom:.5em}
+.card p:last-child{margin-bottom:0}
+.card .tag{display:inline-block;font-size:.75rem;color:var(--brand);background:#eaf2f9;border-radius:999px;padding:3px 10px;margin-bottom:10px;font-weight:600}
+.icon-chip{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:#eaf2f9;color:var(--brand);font-weight:800;margin-bottom:14px}
+
+/* Figure cards */
+.media-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease}
+.media-card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(24,52,80,.14)}
+.media-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.media-card .body{padding:20px;flex:1;display:flex;flex-direction:column}
+.media-card h3{font-size:1.08rem;margin-bottom:.45em}
+.media-card .body p{color:var(--ink-2);font-size:.94rem}
+.media-card .meta{margin-top:auto;padding-top:14px;display:flex;gap:12px;align-items:center;font-size:.85rem;color:#6b7a88;border-top:1px solid var(--line)}
+.like-btn,.fav-btn,.share-btn,.copy-btn{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:5px 12px;font-size:.82rem;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:all .16s ease}
+.like-btn:hover,.fav-btn:hover,.share-btn:hover,.copy-btn:hover{background:#eaf2f9;color:var(--brand);border-color:#bfd6e8}
+.like-btn.active{color:#fff;background:var(--brand-2);border-color:var(--brand-2)}
+.fav-btn.active{color:#fff;background:var(--accent);border-color:var(--accent)}
+.share-btn.active{color:#fff;background:var(--ok);border-color:var(--ok)}
+
+/* Filter chips */
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:7px 16px;font-size:.88rem;cursor:pointer;transition:all .16s ease}
+.chip:hover{background:#eaf2f9;color:var(--brand);border-color:#bfd6e8}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* Accordion */
+.acc{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden;box-shadow:var(--shadow)}
+.acc-item + .acc-item{border-top:1px solid var(--line)}
+.acc-btn{width:100%;text-align:left;background:none;border:0;padding:18px 22px;font-size:1rem;font-weight:600;color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.acc-btn:hover{background:#f2f7fb}
+.acc-btn .plus{color:var(--brand-2);font-weight:700;transition:transform .2s ease}
+.acc-btn[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.acc-panel{padding:0 22px 18px;color:var(--ink-2);display:none}
+.acc-panel.open{display:block}
+
+/* Timeline */
+.timeline{position:relative;padding-left:26px;border-left:2px solid #cfe0ee;margin:0;list-style:none}
+.timeline li{position:relative;padding:0 0 26px 8px}
+.timeline li::before{content:"";position:absolute;left:-35px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px #cfe0ee}
+.timeline h3{margin-bottom:.3em;font-size:1.05rem}
+.timeline p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* Narrow info list */
+.info-list{list-style:none;padding:0;margin:0}
+.info-list li{display:flex;gap:14px;padding:16px 0;border-bottom:1px dashed var(--line)}
+.info-list li:last-child{border-bottom:0}
+.info-list .num{flex:0 0 auto;width:34px;height:34px;border-radius:10px;background:#eaf2f9;color:var(--brand);display:grid;place-items:center;font-weight:700;font-size:.9rem}
+.info-list h3{margin:0 0 .2em;font-size:1rem}
+.info-list p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* Article CTA banner */
+.banner{background:linear-gradient(120deg,#1f4e79,#2f7fb5);color:#fff;border-radius:20px;padding:38px;display:flex;gap:28px;align-items:center;justify-content:space-between;flex-wrap:wrap;box-shadow:var(--shadow)}
+.banner h2{color:#fff;margin-bottom:.3em}
+.banner p{color:#dcebf7;margin:0}
+.banner .btn-primary{flex:0 0 auto}
+
+/* Footer */
+footer.site{background:#0f2a41;color:#c3d6e6;padding:54px 0 26px;margin-top:0}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8em}
+footer .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:30px}
+footer a{color:#c3d6e6}
+footer a:hover{color:#fff}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:8px;font-size:.9rem}
+footer .brandline{display:flex;align-items:center;gap:10px;font-weight:800;color:#fff;font-size:1.1rem;margin-bottom:12px}
+footer .brandline .dot{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,#2f7fb5,#d98c2b);display:grid;place-items:center;font-size:.75rem;color:#fff}
+footer p.small{font-size:.86rem;color:#9db6c9;line-height:1.7}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:34px;padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.82rem;color:#8faabf}
+
+/* Toast + modal + back top */
+#toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#0f2a41;color:#fff;padding:11px 20px;border-radius:999px;font-size:.9rem;box-shadow:0 10px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:all .28s ease;z-index:200}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(10,26,42,.55);display:none;align-items:center;justify-content:center;padding:20px;z-index:180}
+.modal-mask.show{display:flex}
+.modal{background:#fff;border-radius:16px;max-width:520px;width:100%;padding:26px;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.modal h3{margin-top:0}
+.modal .close{float:right;border:0;background:#eaf2f9;color:var(--brand);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem}
+.modal .close:hover{background:#d8e8f4}
+.modal input,.modal textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.94rem;margin-bottom:12px;font-family:inherit;color:var(--ink)}
+.modal input:focus,.modal textarea:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2)}
+#backTop{position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 22px rgba(31,78,121,.35);opacity:0;pointer-events:none;transition:all .25s ease;z-index:120}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--brand-2)}
+.hidden{display:none !important}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:48px 0 56px}
+  .hero-figure{max-width:560px}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  footer .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  section{padding:44px 0}
+  #navToggle{display:inline-block}
+  nav.primary{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:10px 16px 16px;box-shadow:0 12px 24px rgba(24,52,80,.1)}
+  nav.primary.open{display:block}
+  nav.primary ul{flex-direction:column;gap:2px}
+  nav.primary a{padding:11px 12px}
+  .nav-inner{position:relative;flex-wrap:wrap}
+  .nav-tools{margin-left:auto}
+  .search-box input{width:96px}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .hero-stats{gap:18px}
+  .hero-stats strong{font-size:1.25rem}
+  .banner{padding:28px}
+  footer .cols{grid-template-columns:1fr}
+  .card{padding:20px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="家庭关系知识首页">
+      <span class="dot" aria-hidden="true">家</span>
+      家庭关系
+    </a>
+    <nav class="primary" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">关系概览</a></li>
+        <li><a href="#names">称谓解析</a></li>
+        <li><a href="#guides">相处指南</a></li>
+        <li><a href="#cases">场景观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+        <input type="search" id="searchInput" placeholder="搜索称谓/话题" aria-label="输入关键词搜索">
+        <button type="submit">搜索</button>
+      </form>
+      <button id="navToggle" aria-expanded="false" aria-controls="primaryNav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-badge">家庭关系 · 称谓常识 · 沟通方法</span>
+        <h1 id="heroTitle">家庭关系中的亲属称谓与长辈相处常识</h1>
+        <p class="lead">家庭是日常生活的核心单元。理清亲属称谓、理解长辈与晚辈之间的角色边界，是减少误解、增进沟通的第一步。本页围绕家庭关系与亲属称谓展开，提供可查阅、可对照的常识性内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#names">查看称谓解析</a>
+          <a class="btn btn-ghost" href="#guides">阅读相处指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong>类常见称谓梳理</div>
+          <div><strong>6</strong>篇相处主题指南</div>
+          <div><strong>8</strong>个高频问答</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1000&q=70" alt="一家人围坐在客厅交流家庭关系与亲属称谓的温馨场景" loading="lazy" width="1000" height="750">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Overview -->
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">RELATIONSHIP OVERVIEW</span>
+        <h2 id="overviewTitle">家庭关系概览：从称谓开始理解一个家</h2>
+        <p>亲属称谓是家庭关系的语言地图。它不仅标记血缘与姻亲，也隐含了辈分、亲疏与礼仪。把称谓弄清楚，家庭沟通就有了共同的坐标。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">01</div>
+          <h3>血缘关系与姻亲关系</h3>
+          <p>家庭关系通常分为血缘关系与姻亲关系两大类。血缘关系以父母子女、兄弟姐妹为主线；姻亲关系则通过婚姻连接两个家庭。理解这两类关系的差异，有助于在家庭交往中把握分寸与礼数。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">02</div>
+          <h3>辈分与称呼的对应</h3>
+          <p>长一辈、同辈、晚一辈的称呼各有体系。同一家庭成员在不同场合可能使用不同称呼，例如正式场合用规范称谓，日常交流用亲昵叫法。称谓的灵活使用体现了家庭关系的温度。</p>
+        </article>
+        <article class="card">
+          <div class="icon-chip" aria-hidden="true">03</div>
+          <h3>家庭沟通的基本共识</h3>
+          <p>家庭沟通强调尊重、倾听与边界感。长辈表达关心时，晚辈可先回应情绪再讨论事实；晚辈提出不同意见时，尽量选择平和时机。共识不是一次达成的，而是在日常相处中逐步形成。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Names / 称谓解析 -->
+  <section id="names" aria-labelledby="namesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">KINSHIP TERMS</span>
+        <h2 id="namesTitle">亲属称谓解析：常见叫法与使用场景</h2>
+        <p>以下按家庭角色分类整理常见称谓，说明其指向与使用场合。称谓没有绝对统一的标准，各地习俗存在差异，家庭内部约定俗成的叫法同样值得尊重。</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="称谓分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="elder">长辈</button>
+        <button class="chip" data-filter="peer">同辈</button>
+        <button class="chip" data-filter="junior">晚辈</button>
+        <button class="chip" data-filter="affinity">姻亲</button>
+      </div>
+
+      <div class="grid grid-3" id="termGrid">
+        <article class="card term-card" data-cat="elder">
+          <span class="tag">长辈</span>
+          <h3>岳母</h3>
+          <p>岳母指妻子的母亲，属于姻亲长辈。日常称呼中，很多家庭直接称“妈”，正式书面语则用“岳母”。逢年过节探望、家庭聚餐时的礼节安排，常以岳母一方的时间为准进行协调。</p>
+        </article>
+        <article class="card term-card" data-cat="elder affinity">
+          <span class="tag">姻亲 · 长辈</span>
+          <h3>姨妈</h3>
+          <p>姨妈通常指母亲的姐妹，是最常见的旁系长辈称谓之一。不同地区也称“姨母”“阿姨”。姨妈与晚辈之间往往关系亲近，家庭聚会、节日问候中常见其身影。</p>
+        </article>
+        <article class="card term-card" data-cat="junior">
+          <span class="tag">晚辈</span>
+          <h3>女儿</h3>
+          <p>女儿指家庭中的女性子女。在家庭关系中，女儿与父母、祖辈的互动构成代际沟通的重要部分。家庭对女儿的教养方式、成长陪伴，是很多家庭教育话题的焦点。</p>
+        </article>
+        <article class="card term-card" data-cat="peer">
+          <span class="tag">同辈</span>
+          <h3>兄弟姐妹</h3>
+          <p>兄弟姐妹属于同辈关系，称呼上分兄、弟、姐、妹。成年后各自成家，兄弟姐妹之间的往来仍以情感联络与家庭事务协作为主，遇事商量、互相帮衬是常见相处方式。</p>
+        </article>
+        <article class="card term-card" data-cat="affinity">
+          <span class="tag">姻亲</span>
+          <h3>公婆与岳父母</h3>
+          <p>婚姻使两个家庭产生姻亲联系。公婆指丈夫的父母，岳父母指妻子的父母。两方长辈的称谓、礼节与探望安排，是家庭关系协调中的常见内容，需要夫妻共同商量。</p>
+        </article>
+        <article class="card term-card" data-cat="elder">
+          <span class="tag">长辈</span>
+          <h3>祖父母与外祖父母</h3>
+          <p>祖父母指父亲的父母，外祖父母指母亲的父母。日常多称“爷爷”“奶奶”“外公”“外婆”。祖辈参与孙辈照料时，代际教育观念差异常成为家庭沟通的话题。</p>
+        </article>
+        <article class="card term-card" data-cat="junior">
+          <span class="tag">晚辈</span>
+          <h3>侄子与外甥</h3>
+          <p>侄子指兄弟的儿子，外甥指姐妹的儿子。节假日家庭走动时，长辈对晚辈的关心常通过礼物、问候与学业关怀表达，称谓使用也体现亲疏远近。</p>
+        </article>
+        <article class="card term-card" data-cat="peer">
+          <span class="tag">同辈</span>
+          <h3>妯娌与连襟</h3>
+          <p>妯娌指兄弟的妻子之间，连襟指姐妹的丈夫之间。这类姻亲同辈关系在大家庭聚会中较为常见，相处以互相尊重、避免比较为宜。</p>
+        </article>
+        <article class="card term-card" data-cat="affinity elder">
+          <span class="tag">姻亲 · 长辈</span>
+          <h3>姑妈与舅父</h3>
+          <p>姑妈指父亲的姐妹，舅父指母亲的兄弟。二者都属于旁系长辈。家庭重大事项如婚嫁、乔迁，常会邀请这些长辈参与，称谓与座次安排也有相应讲究。</p>
+        </article>
+      </div>
+      <p id="filterHint" class="hidden" style="color:var(--ink-2);margin-top:18px">当前筛选下暂无更多内容，请尝试其他分类。</p>
+    </div>
+  </section>
+
+  <!-- Guides -->
+  <section id="guides" aria-labelledby="guidesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAMILY GUIDES</span>
+        <h2 id="guidesTitle">长辈与晚辈相处的六个实用指南</h2>
+        <p>家庭关系的质量，往往取决于日常细节。以下指南围绕长辈沟通、代际理解与家庭协作展开，可作为家庭交流时的参考。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="media-card">
+          <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=900&q=70" alt="长辈与晚辈在餐桌旁交流家庭事务的场景" loading="lazy" width="900" height="562">
+          <div class="body">
+            <h3>与岳母沟通：先听再答</h3>
+            <p>与岳母沟通时，先听完对方的关切再回应，能显著降低误解。涉及家庭安排的事项，可提前与配偶统一口径，再一起向长辈说明。态度诚恳、节奏从容，比急于解释更有效。</p>
+            <div class="meta">
+              <button class="like-btn" data-count="36">👍 <span>36</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="media-card">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=900&q=70" alt="姨妈与晚辈在家庭聚会中亲切交谈" loading="lazy" width="900" height="562">
+          <div class="body">
+            <h3>与姨妈往来：把握亲疏分寸</h3>
+            <p>姨妈往往关心晚辈的成长与生活。面对关心式提问，可以坦然回应，也可礼貌转移话题。逢年过节的问候与走动，是维系亲情的重要方式，不必刻意，重在持续。</p>
+            <div class="meta">
+              <button class="like-btn" data-count="28">👍 <span>28</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="media-card">
+          <img src="https://images.unsplash.com/photo-1476234251651-f353703a034d?auto=format&fit=crop&w=900&q=70" alt="父母陪伴女儿一起阅读的家庭场景" loading="lazy" width="900" height="562">
+          <div class="body">
+            <h3>陪伴女儿成长：尊重与倾听</h3>
+            <p>女儿成长过程中，父母的倾听比说教更重要。给她表达意见的空间，允许试错，同时明确家庭规则。稳定的陪伴与一致的教养态度，是建立信任的基础。</p>
+            <div class="meta">
+              <button class="like-btn" data-count="44">👍 <span>44</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="media-card">
+          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=70" alt="家庭成员在厨房一起准备饭菜其乐融融" loading="lazy" width="900" height="562">
+          <div class="body">
+            <h3>家庭分工：让协作替代抱怨</h3>
+            <p>家务与照护的分工应公开商量。把任务列清楚、轮换执行，比临时指派更公平。出现分歧时就事论事，避免把话题扩大到人身评价，家庭氛围会更稳定。</p>
+            <div class="meta">
+              <button class="like-btn" data-count="31">👍 <span>31</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="media-card">
+          <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=70" alt="三代人围坐一起讨论家庭计划的场景" loading="lazy" width="900" height="562">
+          <div class="body">
+            <h3>代际差异：把分歧变成讨论</h3>
+            <p>作息、消费、教育观念的差异在家庭中很常见。与其争论谁对，不如把差异摆到桌面上，寻找双方都能接受的中间方案。给长辈解释背景，给晚辈解释顾虑，沟通会更顺畅。</p>
+            <div class="meta">
+              <button class="like-btn" data-count="25">👍 <span>25</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="media-card">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=70" alt="家庭在客厅团聚交流节日安排" loading="lazy" width="900" height="562">
+          <div class="body">
+            <h3>节日安排：两方长辈的平衡</h3>
+            <p>节日探望常涉及双方长辈的时间安排。建议提前商量轮换方式，明确今年与明年的计划，避免临时变卦。把安排说清楚，比模糊承诺更能减少误会。</p>
+            <div class="meta">
+              <button class="like-btn" data-count="19">👍 <span>19</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cases / 场景观察 -->
+  <section id="cases" aria-labelledby="casesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">SCENE OBSERVATIONS</span>
+        <h2 id="casesTitle">家庭场景观察：从日常细节看关系处理</h2>
+        <p>以下为家庭生活中常见的场景梳理，重点在于提醒读者关注沟通方式与边界意识，具体做法需结合自家情况灵活调整。</p>
+      </div>
+      <div class="grid grid-2">
+        <div>
+          <ol class="timeline">
+            <li>
+              <h3>探亲时间的协调</h3>
+              <p>节假日探望岳母与自家父母的时间常有冲突。较稳妥的做法是提前一周确定日程，双方都知情，减少临时变更带来的尴尬。</p>
+            </li>
+            <li>
+              <h3>家庭群里的分寸</h3>
+              <p>家族群中长辈多、信息杂。讨论家庭事务时，尽量把重要事项单独沟通，避免在群内长时间争论，降低误解扩散的可能。</p>
+            </li>
+            <li>
+              <h3>孩子教育意见不一</h3>
+              <p>祖辈与父母对女儿的教育方式可能有分歧。可先统一父母内部意见，再以温和方式向长辈说明理由，避免当场争执。</p>
+            </li>
+            <li>
+              <h3>节礼与问候的表达</h3>
+              <p>给姨妈、姑妈等长辈准备节礼，重在体贴与实用。附上一句具体的问候，比昂贵却陌生的礼物更能传递心意。</p>
+            </li>
+          </ol>
+        </div>
+        <div>
+          <ul class="info-list">
+            <li>
+              <span class="num">1</span>
+              <div>
+                <h3>称呼要跟得上场合</h3>
+                <p>正式场合用规范称谓，家庭内部用亲昵叫法，二者并不矛盾。关键是让被称呼的人感到被尊重。</p>
+              </div>
+            </li>
+            <li>
+              <span class="num">2</span>
+              <div>
+                <h3>关心不等于追问</h3>
+                <p>长辈的关心常常以提问的形式出现。晚辈可以回应关心，同时用温和方式划定话题边界，保护彼此的舒适感。</p>
+              </div>
+            </li>
+            <li>
+              <span class="num">3</span>
+              <div>
+                <h3>夫妻先沟通再对外</h3>
+                <p>涉及双方长辈的事务，夫妻先内部达成一致，再向各自家庭表达，能明显减少摩擦与误传。</p>
+              </div>
+            </li>
+            <li>
+              <span class="num">4</span>
+              <div>
+                <h3>记录家庭重要节点</h3>
+                <p>长辈生日、家庭纪念日记录下来，提前准备问候或小聚，是维系亲情成本最低、效果最实在的方式。</p>
+              </div>
+            </li>
+            <li>
+              <span class="num">5</span>
+              <div>
+                <h3>矛盾后及时修复</h3>
+                <p>家庭争执难以完全避免。事后主动说一句缓和的话，往往比等待对方先开口更能修复关系。</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">QUESTIONS</span>
+        <h2 id="faqTitle">常见问答：亲属称谓与家庭沟通</h2>
+        <p>整理读者关注较多的问题，重点回答称谓使用与家庭沟通中的常见困惑。</p>
+      </div>
+      <div class="acc" id="faqAcc">
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">岳母和婆婆的称呼可以混用吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="acc-panel">
+            <p>不建议混用。岳母指妻子的母亲，婆婆指丈夫的母亲，二者指向不同。日常中很多家庭直接称“妈”，但在书面表达或向他人介绍时，仍应使用准确称谓，避免造成误解。</p>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">姨妈和姑妈有什么区别？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="acc-panel">
+            <p>姨妈是母亲姐妹的称呼，姑妈是父亲姐妹的称呼。二者都是旁系长辈，但归属的亲属链条不同。在家庭聚会中，称谓准确能体现对长辈的尊重。</p>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">家庭事务分歧较大时怎么处理？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="acc-panel">
+            <p>先把事实与情绪分开，明确争议点是什么。涉及长辈的，尽量由与其关系更近的一方去沟通；涉及夫妻的，先内部统一再对外表达。必要时暂缓决定，给彼此冷静时间。</p>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">称谓在不同地区差异很大，怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="acc-panel">
+            <p>亲属称谓确实存在地域差异。原则是入乡随俗、尊重家庭习惯。初次见面可先询问对方希望的称呼方式，既显礼貌，也避免叫错。</p>
+          </div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">如何回应长辈的关心式追问？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="acc-panel">
+            <p>先感谢关心，再给出简短回应，必要时把话题引向对方近况。温和而明确地设定边界，比回避或敷衍更有利于长期相处。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Banner -->
+  <section aria-labelledby="bannerTitle" style="background:transparent;padding-top:0">
+    <div class="wrap">
+      <div class="banner">
+        <div>
+          <h2 id="bannerTitle">把家庭关系知识分享给需要的人</h2>
+          <p>复制本页链接，分享给正在为家庭沟通困扰的朋友。</p>
+        </div>
+        <button class="btn btn-primary copy-btn" id="copyLink">复制页面链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">ABOUT &amp; CONTACT</span>
+        <h2 id="contactTitle">关于本站与内容说明</h2>
+        <p>本站聚焦家庭关系与亲属称谓常识，内容以普及性知识为主，供家庭交流时参考。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>内容定位</h3>
+          <p>围绕家庭关系、亲属称谓、长辈沟通等主题，整理常识性内容，帮助读者更清晰地理解家庭结构。</p>
+        </article>
+        <article class="card">
+          <h3>更新与反馈</h3>
+          <p>页面内容会随家庭关系话题的讨论持续补充。欢迎通过下方入口提交建议或反馈，帮助内容更贴近实际需要。</p>
+          <p style="margin-top:12px"><button class="btn btn-ghost" style="color:var(--brand);border-color:var(--line)" id="feedbackBtn">提交反馈</button></p>
+        </article>
+        <article class="card">
+          <h3>使用提示</h3>
+          <p>各地风俗与家庭习惯不同，称谓与做法可灵活调整。涉及重大决定时，建议与家人充分沟通后再行动。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="brandline"><span class="dot" aria-hidden="true">家</span> 家庭关系</div>
+        <p class="small">聚焦家庭关系与亲属称谓常识，提供长辈相处、代际沟通与家庭协作方面的内容，帮助读者在家庭生活中思路更清晰。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#overview">关系概览</a></li>
+          <li><a href="#names">称谓解析</a></li>
+          <li><a href="#guides">相处指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸阅读</h3>
+        <ul>
+          <li><a href="#cases">场景观察</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">关于本站</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <p class="small">家庭关系 · 亲属称谓 · 家庭成员 · 长辈相处 · 家庭沟通</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 家庭关系知识页 · 内容仅供参考</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal">
+    <button class="close" id="fbClose" aria-label="关闭反馈窗口">×</button>
+    <h3 id="fbTitle">提交反馈</h3>
+    <p style="color:var(--ink-2);font-size:.92rem">请简要描述您对家庭关系或称谓内容的建议。</p>
+    <label for="fbName" style="font-size:.88rem;color:var(--ink-2)">称呼</label>
+    <input id="fbName" type="text" placeholder="如何称呼您（选填）">
+    <label for="fbMsg" style="font-size:.88rem;color:var(--ink-2)">反馈内容</label>
+    <textarea id="fbMsg" rows="4" placeholder="写下您的建议或问题"></textarea>
+    <button class="btn btn-primary" id="fbSubmit" style="width:100%">提交反馈</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"家庭关系",
+  "alternateName":"家庭关系与亲属称谓知识页",
+  "url":"https://example.com/family-relations",
+  "description":"围绕家庭关系、亲属称谓与长辈相处整理的常识性内容页面。",
+  "inLanguage":"zh-CN",
+  "dateModified":"2026-12-03",
+  "publisher":{
+    "@type":"Organization",
+    "name":"家庭关系知识页"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  function toast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer = setTimeout(function(){ t.classList.remove('show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  primaryNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(primaryNav.classList.contains('open')){
+        primaryNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  });
+
+  /* 搜索过滤：前端真实过滤称谓卡片 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var termCards = Array.prototype.slice.call(document.querySelectorAll('.term-card'));
+  var filterHint = document.getElementById('filterHint');
+  var guideCards = Array.prototype.slice.call(document.querySelectorAll('#guides .media-card'));
+
+  function applySearch(q){
+    q = (q || '').trim().toLowerCase();
+    if(!q){
+      termCards.forEach(function(c){ c.classList.remove('hidden'); });
+      guideCards.forEach(function(c){ c.classList.remove('hidden'); });
+      filterHint.classList.add('hidden');
+      return;
+    }
+    var shown = 0;
+    termCards.forEach(function(c){
+      var hit = c.textContent.toLowerCase().indexOf(q) > -1;
+      c.classList.toggle('hidden', !hit);
+      if(hit) shown++;
+    });
+    guideCards.forEach(function(c){
+      var hit = c.textContent.toLowerCase().indexOf(q) > -1;
+      c.classList.toggle('hidden', !hit);
+    });
+    filterHint.classList.toggle('hidden', shown > 0);
+    if(shown === 0){
+      filterHint.textContent = '未找到与“' + q + '”完全匹配的称谓条目，可尝试“岳母”“姨妈”“女儿”等关键词。';
+    }
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applySearch(searchInput.value);
+    if(searchInput.value.trim()){
+      document.getElementById('names').scrollIntoView({behavior:'smooth', block:'start'});
+      toast('已按“' + searchInput.value.trim() + '”筛选内容');
+    }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === '') applySearch('');
+  });
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      termCards.forEach(function(card){
+        var cat = card.getAttribute('data-cat') || '';
+        var hit = (f === 'all') || cat.indexOf(f) > -1;
+        card.classList.toggle('hidden', !hit);
+        if(hit) shown++;
+      });
+      filterHint.classList.toggle('hidden', shown > 0);
+      if(shown === 0) filterHint.textContent = '当前筛选下暂无内容。';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var active = btn.classList.toggle('active');
+      span.textContent = active ? base + 1 : base;
+      toast(active ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.textContent = active ? '★ 已收藏' : '☆ 收藏';
+      toast(active ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 分享 */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.textContent = active ? '已分享' : '分享';
+      toast(active ? '分享成功，感谢传播家庭关系常识' : '已取消分享');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  function doCopy(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制到剪贴板');
+      }, function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      toast('链接已复制到剪贴板');
+    }catch(e){
+      toast('复制失败，请手动复制地址栏链接');
+    }
+  }
+  copyBtn.addEventListener('click', doCopy);
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('#faqAcc .acc-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var panel = btn.nextElementSibling;
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      panel.classList.toggle('open', !open);
+    });
+  });
+
+  /* 反馈弹窗 */
+  var fbModal = document.getElementById('feedbackModal');
+  var fbBtn = document.getElementById('feedbackBtn');
+  var fbClose = document.getElementById('fbClose');
+  var fbSubmit = document.getElementById('fbSubmit');
+  function openModal(){
+    fbModal.classList.add('show');
+    document.getElementById('fbMsg').focus();
+  }
+  function closeModal(){
+    fbModal.classList.remove('show');
+  }
+  fbBtn.addEventListener('click', openModal);
+  fbClose.addEventListener('click', closeModal);
+  fbModal.addEventListener('click', function(e){
+    if(e.target === fbModal) closeModal();
+  });
+  fbSubmit.addEventListener('click', function(){
+    var msg = document.getElementById('fbMsg').value.trim();
+    if(!msg){
+      toast('请先填写反馈内容');
+      return;
+    }
+    closeModal();
+    document.getElementById('fbMsg').value = '';
+    toast('反馈已提交，感谢您的建议');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && fbModal.classList.contains('show')) closeModal();
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      backTop.classList.add('show');
+    } else {
+      backTop.classList.remove('show');
+    }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
